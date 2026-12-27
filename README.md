@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Smart Inventory Manager and Backend Development projects<br><br>👯 I’m looking to collaborate on Java, Spring Boot, and Full-Stack Web Development projects<br><br>🤝 I’m looking for help with Advanced Spring Boot, Microservices, and System Design<br><br>🌱 I’m currently learning Spring Boot, REST APIs, Database Management, and Data Structures & Algorithms<br><br>💬 Ask me about Java, DSA, OOPs, Collections Framework, SQL, and Backend Development<br><br>⚡ Fun fact: I have solved 400+ coding problems on LeetCode and enjoy turning coffee into code ☕
+🔭 I’m currently working on Smart Inventory Manager and Backend Development projects<br><br>👯 I’m looking to collaborate on Java, Spring Boot, and Full-Stack Web Development projects<br><br>🤝 I’m looking for help with Advanced Spring Boot, Microservices, and System Design<br><br>🌱 I’m currently learning Spring Boot, REST APIs, Database Management, and Data Structures & Algorithms<br><br>💬 Ask me about Java, DSA, OOPs, Collections Framework, SQL, and Backend Development<br><br>⚡ Fun fact: I have solved 1000+ coding problems on LeetCode and enjoy turning coffee into code ☕
 
 
 ## 🌐 Socials:
